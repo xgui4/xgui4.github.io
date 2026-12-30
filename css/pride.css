@@ -11,9 +11,7 @@
     --t3: rgb(255 255 135);
 }
 
-
-
-h1 {
+#rainbow-pride {
     background-image: linear-gradient(
         to right,
         var(--p1), 
@@ -23,7 +21,7 @@ h1 {
         var(--p5), 
         var(--p6)
     );
-
+    color: white;
 }
 
 #transbow{
@@ -33,4 +31,5 @@ h1 {
         var(--t2), 
         var(--t3)
     );
+    color: white;
 }
