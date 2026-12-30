@@ -7,6 +7,17 @@
     --clr-slate: #f8f8f2;
     --clr-green: #50fa7b;
     --clr-error: #ff5555; 
+
+    --p1 : rgb(255,0,0);
+    --p2 : rgb(255,1,0);
+    --p3 : rgb(255,133,0);  
+    --p4 : rgb(0,255,00);
+    --p5 : rgb(0,0,255);
+    --p6 : rgb(100,0, 255);
+
+    --t1: rgb(0,50,255);
+    --t2: rgb(255,1,170);
+    --t3: rgb(255 255 135);
 }
 
 body {
@@ -28,10 +39,6 @@ a {
 .active{
     color: var(--clr-slate);
     text-decoration: solid;
-}
-
-md-block {
-    color : var(--clr-slate);
 }
 
 h1 {

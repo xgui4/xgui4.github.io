@@ -1,0 +1,36 @@
+:root {
+    --p1 : rgb(255,0,0);
+    --p2 : rgb(255,1,0);
+    --p3 : rgb(255,133,0);  
+    --p4 : rgb(0,255,00);
+    --p5 : rgb(0,0,255);
+    --p6 : rgb(100,0, 255);
+
+    --t1: rgb(0,50,255);
+    --t2: rgb(255,1,170);
+    --t3: rgb(255 255 135);
+}
+
+
+
+h1 {
+    background-image: linear-gradient(
+        to right,
+        var(--p1), 
+        var(--p2), 
+        var(--p3), 
+        var(--p4), 
+        var(--p5), 
+        var(--p6)
+    );
+
+}
+
+#transbow{
+    background-image: linear-gradient(
+        to right,
+        var(--t1), 
+        var(--t2), 
+        var(--t3)
+    );
+}
